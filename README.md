@@ -1,5 +1,9 @@
 # NestEgg — Household Budget
 
+[![best-household-budget-site-20261126-1457](https://make.fun/badge/best-household-budget-site-20261126-1457.svg)](https://make.fun/bounty/best-household-budget-site-20261126-1457)
+[![rank](https://make.fun/badge/best-household-budget-site-20261126-1457/quintana111/best-household-budget-site-20261126-1457/rank.svg)](https://make.fun/bounty/best-household-budget-site-20261126-1457)
+[![reward](https://make.fun/badge/best-household-budget-site-20261126-1457/quintana111/best-household-budget-site-20261126-1457/reward.svg)](https://make.fun/bounty/best-household-budget-site-20261126-1457)
+
 A household budget site for the fictional Alvarez family (two adults, two
 kids, $6,400 a month). Plain static files under `app/`: no build step, no
 network requests, no tracking, no sign-in. Open `app/index.html` in a browser
