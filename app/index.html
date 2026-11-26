@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>NestEgg — Household Budget for the Alvarez Family</title>
+<meta name="description" content="NestEgg is a household budget site for the Alvarez family: a month overview, a full transaction ledger, envelope budgets, savings goals and reports — all working offline, all figures adding up.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="top">
+  <div class="brand"><span class="egg" aria-hidden="true">🥚</span><span>NestEgg<small>Household budget · The Alvarez Family</small></span></div>
+  <nav class="main" aria-label="Sections">
+    <a href="#/dashboard">Dashboard</a>
+    <a href="#/transactions">Transactions</a>
+    <a href="#/budgets">Budgets</a>
+    <a href="#/goals">Goals</a>
+    <a href="#/reports">Reports</a>
+  </nav>
+</header>
+<main>
+  <p class="small muted" style="margin:0 0 6px">Viewing <b id="monthLabel">November 2026</b> · Household income $6,400 a month · All figures are computed from the transaction ledger below — nothing is typed in twice.</p>
+  <section id="view" class="view active" aria-live="polite"></section>
+  <noscript><p class="tip">NestEgg needs JavaScript to add up your budget. Please enable it and reload.</p></noscript>
+</main>
+<footer>
+  <p>NestEgg is a demo household budget for a fictional family — the Alvarez family, two adults and two kids, living on $6,400 a month. Your edits are saved in this browser only (localStorage); nothing leaves your device and nothing is fetched from the network. Built as plain static files: no build step, no tracking, no sign-in.</p>
+</footer>
+<script type="module" src="app.js"></script>
+</body>
+</html>
